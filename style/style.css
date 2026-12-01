@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(32, 2, 2);
+  height: 100vh;
+}
+
+.picture {
+  width: 50%;
+  height: 100%;
+}
+
+.picture img {
+  width: 100%;
+  height: 100%;
+}
+.card-body {
+  padding: 30px;
+  width: 50%;
+}
+.card-category {
+  padding: 20px 0px 20px 0px;
+  font-size: 14px;
+  color: darkgray;
+  font-size: 20px;
+}
+.card-title {
+  font-size: 30px;
+  padding: 20px 0px 20px 0px;
+}
+.product-discreption {
+  padding: 20px 0px 20px 0px;
+}
+
+.product-price {
+  padding: 20px 0px 20px 0px;
+}
+.btn {
+  /* width: 100%; */
+  padding: 20px 0px 20px 0px;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.product-card {
+  width: 750px;
+  display: flex;
+  justify-content: center;
+  border-radius: 15px;
+  background-color: white;
+  color: black;
+  overflow: hidden;
+}
+.product-discreption {
+  color: darkgray;
+  padding-bottom: 20px;
+}
+.product-price {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 20px;
+}
+.current-price {
+  color: #1e8000;
+  font-size: 35px;
+  font-weight: bold;
+  .old-price {
+    color: darkgray;
+  }
+}
+.btn-add {
+  width: 100%;
+  padding: 15px;
+  color: white;
+  /* outline: none; */
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  background-color: green;
+  font-weight: bold;
+}
+
+/* Tablet screen responsiveness */
+@media screen and (max-width: 768px) {
+  .container {
+    width: 100%;
+    height: 100vh;
+  }
+  .product-card {
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+  }
+  .picture {
+    width: 100%;
+  }
+  .picture img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .card-body {
+    width: 100%;
+    padding: 25px;
+  }
+  .btn-add {
+    width: 100%;
+  }
+}
+
+/* mobile screen responsiveness */
+
+@media screen and (max-width: 375px) {
+  .container {
+    width: 100%;
+  }
+  .product-card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .picture {
+    width: 100%;
+  }
+  .picture img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .card-body {
+    width: 100%;
+    padding: 25px;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 10px 0;
+  }
+
+  .btn-add {
+    width: 100%;
+  }
+}
